@@ -1,7 +1,7 @@
-# 《中阿含經》經目導讀：第 1–150 經
+# 《中阿含經》經目導讀：第 1–200 經
 
 篇名依所據底本；三位數是全書順序編號，不是品內序號。
-每則可直接回到 CBETA 的篇首及所討論的段落。目前已收第 1–150 經；不替換本庫的舊原文，也不預設相關譯本逐號對應。
+每則可直接回到 CBETA 的篇首及所討論的段落。目前已收第 1–200 經；不替換本庫的舊原文，也不預設相關譯本逐號對應。
 
 **底本**：[大正藏 T01n0026](https://cbetaonline.dila.edu.tw/zh/T0026)｜[本條索引卡](../索引卡.md)
 
@@ -157,5 +157,55 @@
 | 148 | [何苦經](141–150.md#148-何苦經) | [0659b15](https://cbetaonline.dila.edu.tw/T01n0026_p0659b15) |
 | 149 | [何欲經](141–150.md#149-何欲經) | [0660c01](https://cbetaonline.dila.edu.tw/T01n0026_p0660c01) |
 | 150 | [欝瘦歌邏經](141–150.md#150-欝瘦歌邏經) | [0660c29](https://cbetaonline.dila.edu.tw/T01n0026_p0660c29) |
+| 151 | [阿攝惒經](151–160.md#151-阿攝惒經) | [0663b25](https://cbetaonline.dila.edu.tw/T01n0026_p0663b25) |
+| 152 | [鸚鵡經](151–160.md#152-鸚鵡經) | [0666c26](https://cbetaonline.dila.edu.tw/T01n0026_p0666c26) |
+| 153 | [鬚閑提經](151–160.md#153-鬚閑提經) | [0670a26](https://cbetaonline.dila.edu.tw/T01n0026_p0670a26) |
+| 154 | [婆羅婆堂經](151–160.md#154-婆羅婆堂經) | [0673b04](https://cbetaonline.dila.edu.tw/T01n0026_p0673b04) |
+| 155 | [須達哆經](151–160.md#155-須達哆經) | [0677a08](https://cbetaonline.dila.edu.tw/T01n0026_p0677a08) |
+| 156 | [梵波羅延經](151–160.md#156-梵波羅延經) | [0678a23](https://cbetaonline.dila.edu.tw/T01n0026_p0678a23) |
+| 157 | [黃蘆園經](151–160.md#157-黃蘆園經) | [0679b04](https://cbetaonline.dila.edu.tw/T01n0026_p0679b04) |
+| 158 | [頭那經](151–160.md#158-頭那經) | [0680b20](https://cbetaonline.dila.edu.tw/T01n0026_p0680b20) |
+| 159 | [阿伽羅訶那經](151–160.md#159-阿伽羅訶那經) | [0681c25](https://cbetaonline.dila.edu.tw/T01n0026_p0681c25) |
+| 160 | [阿蘭那經](151–160.md#160-阿蘭那經) | [0682b10](https://cbetaonline.dila.edu.tw/T01n0026_p0682b10) |
+| 161 | [梵摩經](161–170.md#161-梵摩經) | [0685a05](https://cbetaonline.dila.edu.tw/T01n0026_p0685a05) |
+| 162 | [分別六界經](161–170.md#162-分別六界經) | [0690a19](https://cbetaonline.dila.edu.tw/T01n0026_p0690a19) |
+| 163 | [分別六處經](161–170.md#163-分別六處經) | [0692b22](https://cbetaonline.dila.edu.tw/T01n0026_p0692b22) |
+| 164 | [分別觀法經](161–170.md#164-分別觀法經) | [0694b13](https://cbetaonline.dila.edu.tw/T01n0026_p0694b13) |
+| 165 | [溫泉林天經](161–170.md#165-溫泉林天經) | [0696b26](https://cbetaonline.dila.edu.tw/T01n0026_p0696b26) |
+| 166 | [釋中禪室尊經](161–170.md#166-釋中禪室尊經) | [0698c03](https://cbetaonline.dila.edu.tw/T01n0026_p0698c03) |
+| 167 | [阿難說經](161–170.md#167-阿難說經) | [0699c27](https://cbetaonline.dila.edu.tw/T01n0026_p0699c27) |
+| 168 | [意行經](161–170.md#168-意行經) | [0700b24](https://cbetaonline.dila.edu.tw/T01n0026_p0700b24) |
+| 169 | [拘樓瘦無諍經](161–170.md#169-拘樓瘦無諍經) | [0701b22](https://cbetaonline.dila.edu.tw/T01n0026_p0701b22) |
+| 170 | [鸚鵡經](161–170.md#170-鸚鵡經) | [0703c21](https://cbetaonline.dila.edu.tw/T01n0026_p0703c21) |
+| 171 | [分別大業經](171–180.md#171-分別大業經) | [0706b12](https://cbetaonline.dila.edu.tw/T01n0026_p0706b12) |
+| 172 | [心經](171–180.md#172-心經) | [0709a12](https://cbetaonline.dila.edu.tw/T01n0026_p0709a12) |
+| 173 | [浮彌經](171–180.md#173-浮彌經) | [0709c22](https://cbetaonline.dila.edu.tw/T01n0026_p0709c22) |
+| 174 | [受法經](171–180.md#174-受法經) | [0711b17](https://cbetaonline.dila.edu.tw/T01n0026_p0711b17) |
+| 175 | [受法經](171–180.md#175-受法經) | [0712c04](https://cbetaonline.dila.edu.tw/T01n0026_p0712c04) |
+| 176 | [行禪經](171–180.md#176-行禪經) | [0713c21](https://cbetaonline.dila.edu.tw/T01n0026_p0713c21) |
+| 177 | [說經](171–180.md#177-說經) | [0716b13](https://cbetaonline.dila.edu.tw/T01n0026_p0716b13) |
+| 178 | [獵師經](171–180.md#178-獵師經) | [0718b23](https://cbetaonline.dila.edu.tw/T01n0026_p0718b23) |
+| 179 | [五支物主經](171–180.md#179-五支物主經) | [0720a28](https://cbetaonline.dila.edu.tw/T01n0026_p0720a28) |
+| 180 | [瞿曇彌經](171–180.md#180-瞿曇彌經) | [0721c21](https://cbetaonline.dila.edu.tw/T01n0026_p0721c21) |
+| 181 | [多界經](181–190.md#181-多界經) | [0723a08](https://cbetaonline.dila.edu.tw/T01n0026_p0723a08) |
+| 182 | [馬邑經](181–190.md#182-馬邑經) | [0724c17](https://cbetaonline.dila.edu.tw/T01n0026_p0724c17) |
+| 183 | [馬邑經](181–190.md#183-馬邑經) | [0725c16](https://cbetaonline.dila.edu.tw/T01n0026_p0725c16) |
+| 184 | [牛角娑羅林經](181–190.md#184-牛角娑羅林經) | [0726c25](https://cbetaonline.dila.edu.tw/T01n0026_p0726c25) |
+| 185 | [牛角娑羅林經](181–190.md#185-牛角娑羅林經) | [0729b27](https://cbetaonline.dila.edu.tw/T01n0026_p0729b27) |
+| 186 | [求解經](181–190.md#186-求解經) | [0731a29](https://cbetaonline.dila.edu.tw/T01n0026_p0731a29) |
+| 187 | [說智經](181–190.md#187-說智經) | [0732a21](https://cbetaonline.dila.edu.tw/T01n0026_p0732a21) |
+| 188 | [阿夷那經](181–190.md#188-阿夷那經) | [0734a27](https://cbetaonline.dila.edu.tw/T01n0026_p0734a27) |
+| 189 | [聖道經](181–190.md#189-聖道經) | [0735b27](https://cbetaonline.dila.edu.tw/T01n0026_p0735b27) |
+| 190 | [小空經](181–190.md#190-小空經) | [0736c27](https://cbetaonline.dila.edu.tw/T01n0026_p0736c27) |
+| 191 | [大空經](191–200.md#191-大空經) | [0738a03](https://cbetaonline.dila.edu.tw/T01n0026_p0738a03) |
+| 192 | [加樓烏陀夷經](191–200.md#192-加樓烏陀夷經) | [0740c15](https://cbetaonline.dila.edu.tw/T01n0026_p0740c15) |
+| 193 | [牟犁破群那經](191–200.md#193-牟犁破群那經) | [0744a04](https://cbetaonline.dila.edu.tw/T01n0026_p0744a04) |
+| 194 | [跋陀和利經](191–200.md#194-跋陀和利經) | [0746b18](https://cbetaonline.dila.edu.tw/T01n0026_p0746b18) |
+| 195 | [阿濕貝經](191–200.md#195-阿濕貝經) | [0749c01](https://cbetaonline.dila.edu.tw/T01n0026_p0749c01) |
+| 196 | [周那經](191–200.md#196-周那經) | [0752c11](https://cbetaonline.dila.edu.tw/T01n0026_p0752c11) |
+| 197 | [優婆離經](191–200.md#197-優婆離經) | [0755c17](https://cbetaonline.dila.edu.tw/T01n0026_p0755c17) |
+| 198 | [調御地經](191–200.md#198-調御地經) | [0757a03](https://cbetaonline.dila.edu.tw/T01n0026_p0757a03) |
+| 199 | [癡慧地經](191–200.md#199-癡慧地經) | [0759a19](https://cbetaonline.dila.edu.tw/T01n0026_p0759a19) |
+| 200 | [阿梨吒經](191–200.md#200-阿梨吒經) | [0763b01](https://cbetaonline.dila.edu.tw/T01n0026_p0763b01) |
 
 [學術解讀](../解讀_學術.md)｜[白話解讀](../解讀_白話.md)
