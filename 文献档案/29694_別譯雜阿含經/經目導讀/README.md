@@ -1,7 +1,7 @@
-# 《別譯雜阿含經》經目導讀：第 1–200 經
+# 《別譯雜阿含經》經目導讀：第 1–278 經
 
 三位數是所據底本的經文序號。各小標是編者的檢索標籤，不是藏經原有經題。
-每則可直接回到 CBETA 的篇首及所討論的段落。目前已收第 1–200 經；不替換本庫的舊原文，也不預設相關譯本逐號對應。
+每則可直接回到 CBETA 的篇首及所討論的段落。目前已收第 1–278 經；不替換本庫的舊原文，也不預設相關譯本逐號對應。第 213 則在本底本僅保留互參簡記，無獨立經文；經目照錄其編號。
 
 **底本**：[大正藏 T02n0100](https://cbetaonline.dila.edu.tw/zh/T0100)｜[本條索引卡](../索引卡.md)
 
@@ -207,5 +207,83 @@
 | 198 | [犢子由求解到出家](191–200.md#198-犢子由求解到出家) | [0446a11](https://cbetaonline.dila.edu.tw/T02n0100_p0446a11) |
 | 199 | [優陟問有邊與城門譬](191–200.md#199-優陟問有邊與城門譬) | [0447b19](https://cbetaonline.dila.edu.tw/T02n0100_p0447b19) |
 | 200 | [富那核對斷慢之說](191–200.md#200-富那核對斷慢之說) | [0447c17](https://cbetaonline.dila.edu.tw/T02n0100_p0447c17) |
+| 201 | [河邊四問與阿難所知](201–210.md#201-河邊四問與阿難所知) | [0448a22](https://cbetaonline.dila.edu.tw/T02n0100_p0448a22) |
+| 202 | [須達多在異學園辨見](201–210.md#202-須達多在異學園辨見) | [0448b18](https://cbetaonline.dila.edu.tw/T02n0100_p0448b18) |
+| 203 | [長爪問不忍與三受](201–210.md#203-長爪問不忍與三受) | [0449a04](https://cbetaonline.dila.edu.tw/T02n0100_p0449a04) |
+| 204 | [奢羅浮聲稱知見勝](201–210.md#204-奢羅浮聲稱知見勝) | [0449b28](https://cbetaonline.dila.edu.tw/T02n0100_p0449b28) |
+| 205 | [重巢為偈尋師](201–210.md#205-重巢為偈尋師) | [0450a23](https://cbetaonline.dila.edu.tw/T02n0100_p0450a23) |
+| 206 | [池岸三諦與池神勸起](201–210.md#206-池岸三諦與池神勸起) | [0450c05](https://cbetaonline.dila.edu.tw/T02n0100_p0450c05) |
+| 207 | [闡陀問阿難何以出家](201–210.md#207-闡陀問阿難何以出家) | [0451a11](https://cbetaonline.dila.edu.tw/T02n0100_p0451a11) |
+| 208 | [舍利弗不厭聽法](201–210.md#208-舍利弗不厭聽法) | [0451b09](https://cbetaonline.dila.edu.tw/T02n0100_p0451b09) |
+| 209 | [優陟由論議改問修集](201–210.md#209-優陟由論議改問修集) | [0451c11](https://cbetaonline.dila.edu.tw/T02n0100_p0451c11) |
+| 210 | [尸蔔問學與無學](201–210.md#210-尸蔔問學與無學) | [0452a18](https://cbetaonline.dila.edu.tw/T02n0100_p0452a18) |
+| 211 | [尸蔔問一切是否宿作](211–220.md#211-尸蔔問一切是否宿作) | [0452b04](https://cbetaonline.dila.edu.tw/T02n0100_p0452b04) |
+| 212 | [那利婆力與故友天人](211–220.md#212-那利婆力與故友天人) | [0452c17](https://cbetaonline.dila.edu.tw/T02n0100_p0452c17) |
+| 213 | [須跋陀羅的卷內互參](211–220.md#213-須跋陀羅的卷內互參) | [0453b18](https://cbetaonline.dila.edu.tw/T02n0100_p0453b18) |
+| 214 | [曠野比丘尼證有解脫](211–220.md#214-曠野比丘尼證有解脫) | [0453b28](https://cbetaonline.dila.edu.tw/T02n0100_p0453b28) |
+| 215 | [蘇摩以禪定答女相](211–220.md#215-蘇摩以禪定答女相) | [0453c26](https://cbetaonline.dila.edu.tw/T02n0100_p0453c26) |
+| 216 | [翅舍憍曇彌答喪子之問](211–220.md#216-翅舍憍曇彌答喪子之問) | [0454a18](https://cbetaonline.dila.edu.tw/T02n0100_p0454a18) |
+| 217 | [蓮華色答林中恐嚇](211–220.md#217-蓮華色答林中恐嚇) | [0454b11](https://cbetaonline.dila.edu.tw/T02n0100_p0454b11) |
+| 218 | [石室比丘尼的合車譬](211–220.md#218-石室比丘尼的合車譬) | [0454c14](https://cbetaonline.dila.edu.tw/T02n0100_p0454c14) |
+| 219 | [鼻𭊵比丘尼的種子譬](211–220.md#219-鼻𭊵比丘尼的種子譬) | [0455a08](https://cbetaonline.dila.edu.tw/T02n0100_p0455a08) |
+| 220 | [毘闍耶拒人天五欲](211–220.md#220-毘闍耶拒人天五欲) | [0455b02](https://cbetaonline.dila.edu.tw/T02n0100_p0455b02) |
+| 221 | [折羅不求再生](221–230.md#221-折羅不求再生) | [0455b26](https://cbetaonline.dila.edu.tw/T02n0100_p0455b26) |
+| 222 | [優波折羅不取天樂](221–230.md#222-優波折羅不取天樂) | [0455c23](https://cbetaonline.dila.edu.tw/T02n0100_p0455c23) |
+| 223 | [動頭答從何師剃髮](221–230.md#223-動頭答從何師剃髮) | [0456a22](https://cbetaonline.dila.edu.tw/T02n0100_p0456a22) |
+| 224 | [婆耆奢以月讚佛](221–230.md#224-婆耆奢以月讚佛) | [0456b24](https://cbetaonline.dila.edu.tw/T02n0100_p0456b24) |
+| 225 | [婆耆奢讚憍陳如](221–230.md#225-婆耆奢讚憍陳如) | [0456c10](https://cbetaonline.dila.edu.tw/T02n0100_p0456c10) |
+| 226 | [婆耆奢聽舍利弗講法](221–230.md#226-婆耆奢聽舍利弗講法) | [0456c24](https://cbetaonline.dila.edu.tw/T02n0100_p0456c24) |
+| 227 | [月半說戒與目連察眾](221–230.md#227-月半說戒與目連察眾) | [0457a12](https://cbetaonline.dila.edu.tw/T02n0100_p0457a12) |
+| 228 | [七月自恣相請指過](221–230.md#228-七月自恣相請指過) | [0457a29](https://cbetaonline.dila.edu.tw/T02n0100_p0457a29) |
+| 229 | [婆耆奢獨處覺察退意](221–230.md#229-婆耆奢獨處覺察退意) | [0457c29](https://cbetaonline.dila.edu.tw/T02n0100_p0457c29) |
+| 230 | [婆耆奢乞食問阿難](221–230.md#230-婆耆奢乞食問阿難) | [0458a25](https://cbetaonline.dila.edu.tw/T02n0100_p0458a25) |
+| 231 | [種田與勤作的資生問答](231–240.md#231-種田與勤作的資生問答) | [0458b17](https://cbetaonline.dila.edu.tw/T02n0100_p0458b17) |
+| 232 | [所愛、財、明、淵四答](231–240.md#232-所愛財明淵四答) | [0458c03](https://cbetaonline.dila.edu.tw/T02n0100_p0458c03) |
+| 233 | [兩足與子女何者勝](231–240.md#233-兩足與子女何者勝) | [0458c16](https://cbetaonline.dila.edu.tw/T02n0100_p0458c16) |
+| 234 | [種田天子插答與佛答](231–240.md#234-種田天子插答與佛答) | [0459a02](https://cbetaonline.dila.edu.tw/T02n0100_p0459a02) |
+| 235 | [六愛六觸與世界](231–240.md#235-六愛六觸與世界) | [0459a23](https://cbetaonline.dila.edu.tw/T02n0100_p0459a23) |
+| 236 | [意如何牽世間](231–240.md#236-意如何牽世間) | [0459b07](https://cbetaonline.dila.edu.tw/T02n0100_p0459b07) |
+| 237 | [欲縛與愛縛](231–240.md#237-欲縛與愛縛) | [0459b20](https://cbetaonline.dila.edu.tw/T02n0100_p0459b20) |
+| 238 | [老覆死繞愛縛](231–240.md#238-老覆死繞愛縛) | [0459c04](https://cbetaonline.dila.edu.tw/T02n0100_p0459c04) |
+| 239 | [迷世間到推倒大幢](231–240.md#239-迷世間到推倒大幢) | [0459c17](https://cbetaonline.dila.edu.tw/T02n0100_p0459c17) |
+| 240 | [信為財與實語為味](231–240.md#240-信為財與實語為味) | [0460a08](https://cbetaonline.dila.edu.tw/T02n0100_p0460a08) |
+| 241 | [信作旅伴慧作教授](241–250.md#241-信作旅伴慧作教授) | [0460a24](https://cbetaonline.dila.edu.tw/T02n0100_p0460a24) |
+| 242 | [戒至老與不劫之財](241–250.md#242-戒至老與不劫之財) | [0460b10](https://cbetaonline.dila.edu.tw/T02n0100_p0460b10) |
+| 243 | [愛生與馳求：如何解脫](241–250.md#243-愛生與馳求如何解脫) | [0460b23](https://cbetaonline.dila.edu.tw/T02n0100_p0460b23) |
+| 244 | [愛生與馳求：苦是怖畏](241–250.md#244-愛生與馳求苦是怖畏) | [0460c08](https://cbetaonline.dila.edu.tw/T02n0100_p0460c08) |
+| 245 | [愛生與馳求：業是怖畏](241–250.md#245-愛生與馳求業是怖畏) | [0460c21](https://cbetaonline.dila.edu.tw/T02n0100_p0460c21) |
+| 246 | [非道與不用水之浴](241–250.md#246-非道與不用水之浴) | [0461a05](https://cbetaonline.dila.edu.tw/T02n0100_p0461a05) |
+| 247 | [四陰被稱作一法](241–250.md#247-四陰被稱作一法) | [0461a21](https://cbetaonline.dila.edu.tw/T02n0100_p0461a21) |
+| 248 | [偈從何起、以何為體](241–250.md#248-偈從何起以何為體) | [0461b07](https://cbetaonline.dila.edu.tw/T02n0100_p0461b07) |
+| 249 | [幢與煙作辨識之徵](241–250.md#249-幢與煙作辨識之徵) | [0461b20](https://cbetaonline.dila.edu.tw/T02n0100_p0461b20) |
+| 250 | [婆耆奢守坊時起欲](241–250.md#250-婆耆奢守坊時起欲) | [0461c13](https://cbetaonline.dila.edu.tw/T02n0100_p0461c13) |
+| 251 | [婆耆奢自呵才能生慢](251–260.md#251-婆耆奢自呵才能生慢) | [0462a12](https://cbetaonline.dila.edu.tw/T02n0100_p0462a12) |
+| 252 | [婆耆奢自述得到三明](251–260.md#252-婆耆奢自述得到三明) | [0462a29](https://cbetaonline.dila.edu.tw/T02n0100_p0462a29) |
+| 253 | [四句善語及婆耆奢讚](251–260.md#253-四句善語及婆耆奢讚) | [0462b19](https://cbetaonline.dila.edu.tw/T02n0100_p0462b19) |
+| 254 | [良醫四能與四諦](251–260.md#254-良醫四能與四諦) | [0462c09](https://cbetaonline.dila.edu.tw/T02n0100_p0462c09) |
+| 255 | [問和上尼瞿陀劫波](251–260.md#255-問和上尼瞿陀劫波) | [0463a24](https://cbetaonline.dila.edu.tw/T02n0100_p0463a24) |
+| 256 | [布薩時讚大聲聞](251–260.md#256-布薩時讚大聲聞) | [0463b10](https://cbetaonline.dila.edu.tw/T02n0100_p0463b10) |
+| 257 | [婆耆奢病中請讚](251–260.md#257-婆耆奢病中請讚) | [0463b27](https://cbetaonline.dila.edu.tw/T02n0100_p0463b27) |
+| 258 | [極慢摩納問誰可敬](251–260.md#258-極慢摩納問誰可敬) | [0463c27](https://cbetaonline.dila.edu.tw/T02n0100_p0463c27) |
+| 259 | [優竭提舍利解放繫牲](251–260.md#259-優竭提舍利解放繫牲) | [0464b14](https://cbetaonline.dila.edu.tw/T02n0100_p0464b14) |
+| 260 | [月虧月盈辨兩種丈夫](251–260.md#260-月虧月盈辨兩種丈夫) | [0465b06](https://cbetaonline.dila.edu.tw/T02n0100_p0465b06) |
+| 261 | [生聽問布施能否施他](261–270.md#261-生聽問布施能否施他) | [0465c05](https://cbetaonline.dila.edu.tw/T02n0100_p0465c05) |
+| 262 | [老父持杖乞食與七子](261–270.md#262-老父持杖乞食與七子) | [0466a03](https://cbetaonline.dila.edu.tw/T02n0100_p0466a03) |
+| 263 | [同持鉢並非同為比丘](261–270.md#263-同持鉢並非同為比丘) | [0466b07](https://cbetaonline.dila.edu.tw/T02n0100_p0466b07) |
+| 264 | [豆羅闍問何以不耕](261–270.md#264-豆羅闍問何以不耕) | [0466b18](https://cbetaonline.dila.edu.tw/T02n0100_p0466b18) |
+| 265 | [梵天比丘母前行乞](261–270.md#265-梵天比丘母前行乞) | [0466c12](https://cbetaonline.dila.edu.tw/T02n0100_p0466c12) |
+| 266 | [佛名不是父母所制](261–270.md#266-佛名不是父母所制) | [0467a06](https://cbetaonline.dila.edu.tw/T02n0100_p0467a06) |
+| 267 | [煙氏尋足跡遇佛](261–270.md#267-煙氏尋足跡遇佛) | [0467a26](https://cbetaonline.dila.edu.tw/T02n0100_p0467a26) |
+| 268 | [火姓以賤稱相呼](261–270.md#268-火姓以賤稱相呼) | [0467b27](https://cbetaonline.dila.edu.tw/T02n0100_p0467b27) |
+| 269 | [求迦尼娑初偈修三業](261–270.md#269-求迦尼娑初偈修三業) | [0468b27](https://cbetaonline.dila.edu.tw/T02n0100_p0468b27) |
+| 270 | [阿難傳四句與梵志問源](261–270.md#270-阿難傳四句與梵志問源) | [0468c14](https://cbetaonline.dila.edu.tw/T02n0100_p0468c14) |
+| 271 | [天女讚三寶再誦善偈](271–278.md#271-天女讚三寶再誦善偈) | [0469a03](https://cbetaonline.dila.edu.tw/T02n0100_p0469a03) |
+| 272 | [毘舍離兩天女說偈](271–278.md#272-毘舍離兩天女說偈) | [0469a17](https://cbetaonline.dila.edu.tw/T02n0100_p0469a17) |
+| 273 | [逆風揚土與瞋還報](271–278.md#273-逆風揚土與瞋還報) | [0469b10](https://cbetaonline.dila.edu.tw/T02n0100_p0469b10) |
+| 274 | [作惡即自作怨](271–278.md#274-作惡即自作怨) | [0469b27](https://cbetaonline.dila.edu.tw/T02n0100_p0469b27) |
+| 275 | [口懺與心過是否真除](271–278.md#275-口懺與心過是否真除) | [0469c10](https://cbetaonline.dila.edu.tw/T02n0100_p0469c10) |
+| 276 | [瞿迦梨再謗與胡麻譬](271–278.md#276-瞿迦梨再謗與胡麻譬) | [0470a14](https://cbetaonline.dila.edu.tw/T02n0100_p0470a14) |
+| 277 | [輕人如何反為人輕](271–278.md#277-輕人如何反為人輕) | [0470b21](https://cbetaonline.dila.edu.tw/T02n0100_p0470b21) |
+| 278 | [敬順陵邈的短偈](271–278.md#278-敬順陵邈的短偈) | [0471a17](https://cbetaonline.dila.edu.tw/T02n0100_p0471a17) |
 
 [學術解讀](../解讀_學術.md)｜[白話解讀](../解讀_白話.md)
