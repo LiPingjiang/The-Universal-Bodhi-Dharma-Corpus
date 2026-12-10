@@ -1,7 +1,7 @@
-# 《別譯雜阿含經》經目導讀：第 1–100 經
+# 《別譯雜阿含經》經目導讀：第 1–150 經
 
 三位數是所據底本的經文序號。各小標是編者的檢索標籤，不是藏經原有經題。
-每則可直接回到 CBETA 的篇首及所討論的段落。目前已收第 1–100 經；不替換本庫的舊原文，也不預設相關譯本逐號對應。
+每則可直接回到 CBETA 的篇首及所討論的段落。目前已收第 1–150 經；不替換本庫的舊原文，也不預設相關譯本逐號對應。
 
 **底本**：[大正藏 T02n0100](https://cbetaonline.dila.edu.tw/zh/T0100)｜[本條索引卡](../索引卡.md)
 
@@ -107,5 +107,55 @@
 | 098 | [可以洗掉的是身垢還是惡行](091–100.md#098-可以洗掉的是身垢還是惡行) | [0408b25](https://cbetaonline.dila.edu.tw/T02n0100_p0408b25) |
 | 099 | [欲施祭餘與何謂婆羅門](091–100.md#099-欲施祭餘與何謂婆羅門) | [0408c27](https://cbetaonline.dila.edu.tw/T02n0100_p0408c27) |
 | 100 | [外髻與內在的結](091–100.md#100-外髻與內在的結) | [0409c14](https://cbetaonline.dila.edu.tw/T02n0100_p0409c14) |
+| 101 | [菩提樹下依止於法](101–110.md#101-菩提樹下依止於法) | [0410a03](https://cbetaonline.dila.edu.tw/T02n0100_p0410a03) |
+| 102 | [梵主隨喜四念處](101–110.md#102-梵主隨喜四念處) | [0410b10](https://cbetaonline.dila.edu.tw/T02n0100_p0410b10) |
+| 103 | [種姓與明行](101–110.md#103-種姓與明行) | [0410c21](https://cbetaonline.dila.edu.tw/T02n0100_p0410c21) |
+| 104 | [林居與返僧](101–110.md#104-林居與返僧) | [0411a02](https://cbetaonline.dila.edu.tw/T02n0100_p0411a02) |
+| 105 | [四梵身天各說一偈](101–110.md#105-四梵身天各說一偈) | [0411a24](https://cbetaonline.dila.edu.tw/T02n0100_p0411a24) |
+| 106 | [瞿迦梨與口中之斧](101–110.md#106-瞿迦梨與口中之斧) | [0411b24](https://cbetaonline.dila.edu.tw/T02n0100_p0411b24) |
+| 107 | [二梵不戀光色](101–110.md#107-二梵不戀光色) | [0412a05](https://cbetaonline.dila.edu.tw/T02n0100_p0412a05) |
+| 108 | [婆迦執梵宮為常](101–110.md#108-婆迦執梵宮為常) | [0412b07](https://cbetaonline.dila.edu.tw/T02n0100_p0412b07) |
+| 109 | [梵頂四方與捨常見](101–110.md#109-梵頂四方與捨常見) | [0412c19](https://cbetaonline.dila.edu.tw/T02n0100_p0412c19) |
+| 110 | [雙樹間度須跋陀羅](101–110.md#110-雙樹間度須跋陀羅) | [0413a27](https://cbetaonline.dila.edu.tw/T02n0100_p0413a27) |
+| 111 | [初月與入施主家](111–120.md#111-初月與入施主家) | [0414a18](https://cbetaonline.dila.edu.tw/T02n0100_p0414a18) |
+| 112 | [赴施主家不預定所得](111–120.md#112-赴施主家不預定所得) | [0414c12](https://cbetaonline.dila.edu.tw/T02n0100_p0414c12) |
+| 113 | [難荼與阿毘浮爭勝](111–120.md#113-難荼與阿毘浮爭勝) | [0415a05](https://cbetaonline.dila.edu.tw/T02n0100_p0415a05) |
+| 114 | [難教與善法增長](111–120.md#114-難教與善法增長) | [0415b23](https://cbetaonline.dila.edu.tw/T02n0100_p0415b23) |
+| 115 | [從仿效頭陀到追逐四事](111–120.md#115-從仿效頭陀到追逐四事) | [0415c18](https://cbetaonline.dila.edu.tw/T02n0100_p0415c18) |
+| 116 | [老迦葉不換納衣](111–120.md#116-老迦葉不換納衣) | [0416b08](https://cbetaonline.dila.edu.tw/T02n0100_p0416b08) |
+| 117 | [分半座與迦葉師承](111–120.md#117-分半座與迦葉師承) | [0416c07](https://cbetaonline.dila.edu.tw/T02n0100_p0416c07) |
+| 118 | [尼精舍的賣針譬](111–120.md#118-尼精舍的賣針譬) | [0417a23](https://cbetaonline.dila.edu.tw/T02n0100_p0417a23) |
+| 119 | [遊行減眾與迦葉自述](111–120.md#119-遊行減眾與迦葉自述) | [0417c09](https://cbetaonline.dila.edu.tw/T02n0100_p0417c09) |
+| 120 | [死後四問何以不答](111–120.md#120-死後四問何以不答) | [0419a03](https://cbetaonline.dila.edu.tw/T02n0100_p0419a03) |
+| 121 | [戒多行少與相似金](121–130.md#121-戒多行少與相似金) | [0419b14](https://cbetaonline.dila.edu.tw/T02n0100_p0419b14) |
+| 122 | [伎主問死後生天](121–130.md#122-伎主問死後生天) | [0420a07](https://cbetaonline.dila.edu.tw/T02n0100_p0420a07) |
+| 123 | [鬪將問箭莊嚴天](121–130.md#123-鬪將問箭莊嚴天) | [0420b10](https://cbetaonline.dila.edu.tw/T02n0100_p0420b10) |
+| 124 | [調馬師與不再教授](121–130.md#124-調馬師與不再教授) | [0420c10](https://cbetaonline.dila.edu.tw/T02n0100_p0420c10) |
+| 125 | [惱觸語如何成惡性](121–130.md#125-惱觸語如何成惡性) | [0421a11](https://cbetaonline.dila.edu.tw/T02n0100_p0421a11) |
+| 126 | [頂髮問比丘持金](121–130.md#126-頂髮問比丘持金) | [0421b11](https://cbetaonline.dila.edu.tw/T02n0100_p0421b11) |
+| 127 | [王頂髮問欲樂與中道](121–130.md#127-王頂髮問欲樂與中道) | [0421c24](https://cbetaonline.dila.edu.tw/T02n0100_p0421c24) |
+| 128 | [驢姓從親子憂苦問欲](121–130.md#128-驢姓從親子憂苦問欲) | [0422c18](https://cbetaonline.dila.edu.tw/T02n0100_p0422c18) |
+| 129 | [閉口姓以饑饉為難](121–130.md#129-閉口姓以饑饉為難) | [0423b14](https://cbetaonline.dila.edu.tw/T02n0100_p0423b14) |
+| 130 | [閉口姓問說法何以有別](121–130.md#130-閉口姓問說法何以有別) | [0424a05](https://cbetaonline.dila.edu.tw/T02n0100_p0424a05) |
+| 131 | [結集論者問多作與業果](131–140.md#131-結集論者問多作與業果) | [0424c14](https://cbetaonline.dila.edu.tw/T02n0100_p0424c14) |
+| 132 | [林居一食而顏色和](131–140.md#132-林居一食而顏色和) | [0426a06](https://cbetaonline.dila.edu.tw/T02n0100_p0426a06) |
+| 133 | [空林中的慢與放逸](131–140.md#133-空林中的慢與放逸) | [0426a24](https://cbetaonline.dila.edu.tw/T02n0100_p0426a24) |
+| 134 | [晝夜增長的福業](131–140.md#134-晝夜增長的福業) | [0426b11](https://cbetaonline.dila.edu.tw/T02n0100_p0426b11) |
+| 135 | [由飲食衣乘問到施法](131–140.md#135-由飲食衣乘問到施法) | [0426b27](https://cbetaonline.dila.edu.tw/T02n0100_p0426b27) |
+| 136 | [遲緩王分施與共修](131–140.md#136-遲緩王分施與共修) | [0426c14](https://cbetaonline.dila.edu.tw/T02n0100_p0426c14) |
+| 137 | [遠遊、家中與後世之親](131–140.md#137-遠遊家中與後世之親) | [0427a18](https://cbetaonline.dila.edu.tw/T02n0100_p0427a18) |
+| 138 | [畏死時作福或求寂滅](131–140.md#138-畏死時作福或求寂滅) | [0427b06](https://cbetaonline.dila.edu.tw/T02n0100_p0427b06) |
+| 139 | [四時不停與求涅槃](131–140.md#139-四時不停與求涅槃) | [0427b24](https://cbetaonline.dila.edu.tw/T02n0100_p0427b24) |
+| 140 | [渡流的四組五法](131–140.md#140-渡流的四組五法) | [0427c11](https://cbetaonline.dila.edu.tw/T02n0100_p0427c11) |
+| 141 | [寤寐與戒行的倒置](141–150.md#141-寤寐與戒行的倒置) | [0427c26](https://cbetaonline.dila.edu.tw/T02n0100_p0427c26) |
+| 142 | [子孫財畜與憂喜](141–150.md#142-子孫財畜與憂喜) | [0428a16](https://cbetaonline.dila.edu.tw/T02n0100_p0428a16) |
+| 143 | [三馬譬的七生之內](141–150.md#143-三馬譬的七生之內) | [0428b04](https://cbetaonline.dila.edu.tw/T02n0100_p0428b04) |
+| 144 | [三馬譬的不還](141–150.md#144-三馬譬的不還) | [0428c16](https://cbetaonline.dila.edu.tw/T02n0100_p0428c16) |
+| 145 | [三馬譬的阿羅漢](141–150.md#145-三馬譬的阿羅漢) | [0429a09](https://cbetaonline.dila.edu.tw/T02n0100_p0429a09) |
+| 146 | [王乘之馬與戒力見諦](141–150.md#146-王乘之馬與戒力見諦) | [0429a23](https://cbetaonline.dila.edu.tw/T02n0100_p0429a23) |
+| 147 | [善調能忍不鬥](141–150.md#147-善調能忍不鬥) | [0429b08](https://cbetaonline.dila.edu.tw/T02n0100_p0429b08) |
+| 148 | [鞭影到徹骨與醒悟遠近](141–150.md#148-鞭影到徹骨與醒悟遠近) | [0429b15](https://cbetaonline.dila.edu.tw/T02n0100_p0429b15) |
+| 149 | [八種惡馬與拒受舉過](141–150.md#149-八種惡馬與拒受舉過) | [0429c11](https://cbetaonline.dila.edu.tw/T02n0100_p0429c11) |
+| 150 | [八種賢馬與自陳過失](141–150.md#150-八種賢馬與自陳過失) | [0430a28](https://cbetaonline.dila.edu.tw/T02n0100_p0430a28) |
 
 [學術解讀](../解讀_學術.md)｜[白話解讀](../解讀_白話.md)
