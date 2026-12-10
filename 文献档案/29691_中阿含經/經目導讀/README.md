@@ -1,7 +1,7 @@
-# 《中阿含經》經目導讀：第 1–100 經
+# 《中阿含經》經目導讀：第 1–150 經
 
 篇名依所據底本；三位數是全書順序編號，不是品內序號。
-每則可直接回到 CBETA 的篇首及所討論的段落。目前已收第 1–100 經；不替換本庫的舊原文，也不預設相關譯本逐號對應。
+每則可直接回到 CBETA 的篇首及所討論的段落。目前已收第 1–150 經；不替換本庫的舊原文，也不預設相關譯本逐號對應。
 
 **底本**：[大正藏 T01n0026](https://cbetaonline.dila.edu.tw/zh/T0026)｜[本條索引卡](../索引卡.md)
 
@@ -107,5 +107,55 @@
 | 098 | [念處經](091–100.md#098-念處經) | [0582b07](https://cbetaonline.dila.edu.tw/T01n0026_p0582b07) |
 | 099 | [苦陰經](091–100.md#099-苦陰經) | [0584c08](https://cbetaonline.dila.edu.tw/T01n0026_p0584c08) |
 | 100 | [苦陰經](091–100.md#100-苦陰經) | [0586b02](https://cbetaonline.dila.edu.tw/T01n0026_p0586b02) |
+| 101 | [增上心經](101–110.md#101-增上心經) | [0588a03](https://cbetaonline.dila.edu.tw/T01n0026_p0588a03) |
+| 102 | [念經](101–110.md#102-念經) | [0589a11](https://cbetaonline.dila.edu.tw/T01n0026_p0589a11) |
+| 103 | [師子吼經](101–110.md#103-師子吼經) | [0590b05](https://cbetaonline.dila.edu.tw/T01n0026_p0590b05) |
+| 104 | [優曇婆邏經](101–110.md#104-優曇婆邏經) | [0591b26](https://cbetaonline.dila.edu.tw/T01n0026_p0591b26) |
+| 105 | [願經](101–110.md#105-願經) | [0595c11](https://cbetaonline.dila.edu.tw/T01n0026_p0595c11) |
+| 106 | [想經](101–110.md#106-想經) | [0596b09](https://cbetaonline.dila.edu.tw/T01n0026_p0596b09) |
+| 107 | [林經](101–110.md#107-林經) | [0596c25](https://cbetaonline.dila.edu.tw/T01n0026_p0596c25) |
+| 108 | [林經](101–110.md#108-林經) | [0597c11](https://cbetaonline.dila.edu.tw/T01n0026_p0597c11) |
+| 109 | [自觀心經](101–110.md#109-自觀心經) | [0598b07](https://cbetaonline.dila.edu.tw/T01n0026_p0598b07) |
+| 110 | [自觀心經](101–110.md#110-自觀心經) | [0598c21](https://cbetaonline.dila.edu.tw/T01n0026_p0598c21) |
+| 111 | [達梵行經](111–120.md#111-達梵行經) | [0599b08](https://cbetaonline.dila.edu.tw/T01n0026_p0599b08) |
+| 112 | [阿奴波經](111–120.md#112-阿奴波經) | [0600b28](https://cbetaonline.dila.edu.tw/T01n0026_p0600b28) |
+| 113 | [諸法本經](111–120.md#113-諸法本經) | [0602b28](https://cbetaonline.dila.edu.tw/T01n0026_p0602b28) |
+| 114 | [優陀羅經](111–120.md#114-優陀羅經) | [0603a03](https://cbetaonline.dila.edu.tw/T01n0026_p0603a03) |
+| 115 | [蜜丸喻經](111–120.md#115-蜜丸喻經) | [0603b09](https://cbetaonline.dila.edu.tw/T01n0026_p0603b09) |
+| 116 | [瞿曇彌經](111–120.md#116-瞿曇彌經) | [0605a08](https://cbetaonline.dila.edu.tw/T01n0026_p0605a08) |
+| 117 | [柔軟經](111–120.md#117-柔軟經) | [0607c04](https://cbetaonline.dila.edu.tw/T01n0026_p0607c04) |
+| 118 | [龍象經](111–120.md#118-龍象經) | [0608b02](https://cbetaonline.dila.edu.tw/T01n0026_p0608b02) |
+| 119 | [說處經](111–120.md#119-說處經) | [0609a06](https://cbetaonline.dila.edu.tw/T01n0026_p0609a06) |
+| 120 | [說無常經](111–120.md#120-說無常經) | [0609c02](https://cbetaonline.dila.edu.tw/T01n0026_p0609c02) |
+| 121 | [請請經](121–130.md#121-請請經) | [0610a08](https://cbetaonline.dila.edu.tw/T01n0026_p0610a08) |
+| 122 | [瞻波經](121–130.md#122-瞻波經) | [0610c22](https://cbetaonline.dila.edu.tw/T01n0026_p0610c22) |
+| 123 | [沙門二十億經](121–130.md#123-沙門二十億經) | [0611c26](https://cbetaonline.dila.edu.tw/T01n0026_p0611c26) |
+| 124 | [八難經](121–130.md#124-八難經) | [0613a27](https://cbetaonline.dila.edu.tw/T01n0026_p0613a27) |
+| 125 | [貧窮經](121–130.md#125-貧窮經) | [0614a13](https://cbetaonline.dila.edu.tw/T01n0026_p0614a13) |
+| 126 | [行欲經](121–130.md#126-行欲經) | [0615a08](https://cbetaonline.dila.edu.tw/T01n0026_p0615a08) |
+| 127 | [福田經](121–130.md#127-福田經) | [0616a05](https://cbetaonline.dila.edu.tw/T01n0026_p0616a05) |
+| 128 | [優婆塞經](121–130.md#128-優婆塞經) | [0616a27](https://cbetaonline.dila.edu.tw/T01n0026_p0616a27) |
+| 129 | [怨家經](121–130.md#129-怨家經) | [0617b19](https://cbetaonline.dila.edu.tw/T01n0026_p0617b19) |
+| 130 | [教曇彌經](121–130.md#130-教曇彌經) | [0618b18](https://cbetaonline.dila.edu.tw/T01n0026_p0618b18) |
+| 131 | [降魔經](131–140.md#131-降魔經) | [0620b07](https://cbetaonline.dila.edu.tw/T01n0026_p0620b07) |
+| 132 | [賴吒惒羅經](131–140.md#132-賴吒惒羅經) | [0623a11](https://cbetaonline.dila.edu.tw/T01n0026_p0623a11) |
+| 133 | [優婆離經](131–140.md#133-優婆離經) | [0628a18](https://cbetaonline.dila.edu.tw/T01n0026_p0628a18) |
+| 134 | [釋問經](131–140.md#134-釋問經) | [0632c27](https://cbetaonline.dila.edu.tw/T01n0026_p0632c27) |
+| 135 | [善生經](131–140.md#135-善生經) | [0638c06](https://cbetaonline.dila.edu.tw/T01n0026_p0638c06) |
+| 136 | [商人求財經](131–140.md#136-商人求財經) | [0642a28](https://cbetaonline.dila.edu.tw/T01n0026_p0642a28) |
+| 137 | [世間經](131–140.md#137-世間經) | [0645b09](https://cbetaonline.dila.edu.tw/T01n0026_p0645b09) |
+| 138 | [福經](131–140.md#138-福經) | [0645c14](https://cbetaonline.dila.edu.tw/T01n0026_p0645c14) |
+| 139 | [息止道經](131–140.md#139-息止道經) | [0646c09](https://cbetaonline.dila.edu.tw/T01n0026_p0646c09) |
+| 140 | [至邊經](131–140.md#140-至邊經) | [0647a15](https://cbetaonline.dila.edu.tw/T01n0026_p0647a15) |
+| 141 | [喻經](141–150.md#141-喻經) | [0647b18](https://cbetaonline.dila.edu.tw/T01n0026_p0647b18) |
+| 142 | [雨勢經](141–150.md#142-雨勢經) | [0648a24](https://cbetaonline.dila.edu.tw/T01n0026_p0648a24) |
+| 143 | [傷歌邏經](141–150.md#143-傷歌邏經) | [0650b09](https://cbetaonline.dila.edu.tw/T01n0026_p0650b09) |
+| 144 | [算數目揵連經](141–150.md#144-算數目揵連經) | [0652a07](https://cbetaonline.dila.edu.tw/T01n0026_p0652a07) |
+| 145 | [瞿默目揵連經](141–150.md#145-瞿默目揵連經) | [0653c20](https://cbetaonline.dila.edu.tw/T01n0026_p0653c20) |
+| 146 | [象跡喻經](141–150.md#146-象跡喻經) | [0656a14](https://cbetaonline.dila.edu.tw/T01n0026_p0656a14) |
+| 147 | [聞德經](141–150.md#147-聞德經) | [0658a29](https://cbetaonline.dila.edu.tw/T01n0026_p0658a29) |
+| 148 | [何苦經](141–150.md#148-何苦經) | [0659b15](https://cbetaonline.dila.edu.tw/T01n0026_p0659b15) |
+| 149 | [何欲經](141–150.md#149-何欲經) | [0660c01](https://cbetaonline.dila.edu.tw/T01n0026_p0660c01) |
+| 150 | [欝瘦歌邏經](141–150.md#150-欝瘦歌邏經) | [0660c29](https://cbetaonline.dila.edu.tw/T01n0026_p0660c29) |
 
 [學術解讀](../解讀_學術.md)｜[白話解讀](../解讀_白話.md)
