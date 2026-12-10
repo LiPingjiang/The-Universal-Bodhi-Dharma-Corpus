@@ -1,7 +1,7 @@
-# 《中阿含經》經目導讀：第 1–50 經
+# 《中阿含經》經目導讀：第 1–100 經
 
 篇名依所據底本；三位數是全書順序編號，不是品內序號。
-每則可直接回到 CBETA 的篇首及所討論的段落。這一輯只收第 1–50 經；不替換本庫的舊原文，也不預設相關譯本逐號對應。
+每則可直接回到 CBETA 的篇首及所討論的段落。目前已收第 1–100 經；不替換本庫的舊原文，也不預設相關譯本逐號對應。
 
 **底本**：[大正藏 T01n0026](https://cbetaonline.dila.edu.tw/zh/T0026)｜[本條索引卡](../索引卡.md)
 
@@ -57,5 +57,55 @@
 | 048 | [戒經](041–050.md#048-戒經) | [0486c03](https://cbetaonline.dila.edu.tw/T01n0026_p0486c03) |
 | 049 | [恭敬經](041–050.md#049-恭敬經) | [0486c21](https://cbetaonline.dila.edu.tw/T01n0026_p0486c21) |
 | 050 | [恭敬經](041–050.md#050-恭敬經) | [0487a15](https://cbetaonline.dila.edu.tw/T01n0026_p0487a15) |
+| 051 | [本際經](051–060.md#051-本際經) | [0487b03](https://cbetaonline.dila.edu.tw/T01n0026_p0487b03) |
+| 052 | [食經](051–060.md#052-食經) | [0487c24](https://cbetaonline.dila.edu.tw/T01n0026_p0487c24) |
+| 053 | [食經](051–060.md#053-食經) | [0489a25](https://cbetaonline.dila.edu.tw/T01n0026_p0489a25) |
+| 054 | [盡智經](051–060.md#054-盡智經) | [0489c28](https://cbetaonline.dila.edu.tw/T01n0026_p0489c28) |
+| 055 | [涅槃經](051–060.md#055-涅槃經) | [0490b29](https://cbetaonline.dila.edu.tw/T01n0026_p0490b29) |
+| 056 | [彌醯經](051–060.md#056-彌醯經) | [0491a14](https://cbetaonline.dila.edu.tw/T01n0026_p0491a14) |
+| 057 | [即為比丘說經](051–060.md#057-即為比丘說經) | [0492a13](https://cbetaonline.dila.edu.tw/T01n0026_p0492a13) |
+| 058 | [七寶經](051–060.md#058-七寶經) | [0493a10](https://cbetaonline.dila.edu.tw/T01n0026_p0493a10) |
+| 059 | [三十二相經](051–060.md#059-三十二相經) | [0493a24](https://cbetaonline.dila.edu.tw/T01n0026_p0493a24) |
+| 060 | [四洲經](051–060.md#060-四洲經) | [0494b09](https://cbetaonline.dila.edu.tw/T01n0026_p0494b09) |
+| 061 | [牛糞喻經](061–070.md#061-牛糞喻經) | [0496a15](https://cbetaonline.dila.edu.tw/T01n0026_p0496a15) |
+| 062 | [頻鞞娑邏王迎佛經](061–070.md#062-頻鞞娑邏王迎佛經) | [0497b02](https://cbetaonline.dila.edu.tw/T01n0026_p0497b02) |
+| 063 | [鞞婆陵耆經](061–070.md#063-鞞婆陵耆經) | [0499a09](https://cbetaonline.dila.edu.tw/T01n0026_p0499a09) |
+| 064 | [天使經](061–070.md#064-天使經) | [0503a21](https://cbetaonline.dila.edu.tw/T01n0026_p0503a21) |
+| 065 | [烏鳥喻經](061–070.md#065-烏鳥喻經) | [0506b11](https://cbetaonline.dila.edu.tw/T01n0026_p0506b11) |
+| 066 | [說本經](061–070.md#066-說本經) | [0508c09](https://cbetaonline.dila.edu.tw/T01n0026_p0508c09) |
+| 067 | [大天㮈林經](061–070.md#067-大天㮈林經) | [0511c21](https://cbetaonline.dila.edu.tw/T01n0026_p0511c21) |
+| 068 | [大善見王經](061–070.md#068-大善見王經) | [0515b03](https://cbetaonline.dila.edu.tw/T01n0026_p0515b03) |
+| 069 | [三十喻經](061–070.md#069-三十喻經) | [0518c09](https://cbetaonline.dila.edu.tw/T01n0026_p0518c09) |
+| 070 | [轉輪王經](061–070.md#070-轉輪王經) | [0520b16](https://cbetaonline.dila.edu.tw/T01n0026_p0520b16) |
+| 071 | [蜱肆經](071–080.md#071-蜱肆經) | [0525a10](https://cbetaonline.dila.edu.tw/T01n0026_p0525a10) |
+| 072 | [長壽王本起經](071–080.md#072-長壽王本起經) | [0532c09](https://cbetaonline.dila.edu.tw/T01n0026_p0532c09) |
+| 073 | [天經](071–080.md#073-天經) | [0539b19](https://cbetaonline.dila.edu.tw/T01n0026_p0539b19) |
+| 074 | [八念經](071–080.md#074-八念經) | [0540c18](https://cbetaonline.dila.edu.tw/T01n0026_p0540c18) |
+| 075 | [淨不動道經](071–080.md#075-淨不動道經) | [0542b03](https://cbetaonline.dila.edu.tw/T01n0026_p0542b03) |
+| 076 | [郁伽支羅經](071–080.md#076-郁伽支羅經) | [0543c01](https://cbetaonline.dila.edu.tw/T01n0026_p0543c01) |
+| 077 | [娑雞帝三族姓子經](071–080.md#077-娑雞帝三族姓子經) | [0544b21](https://cbetaonline.dila.edu.tw/T01n0026_p0544b21) |
+| 078 | [梵天請佛經](071–080.md#078-梵天請佛經) | [0547a09](https://cbetaonline.dila.edu.tw/T01n0026_p0547a09) |
+| 079 | [有勝天經](071–080.md#079-有勝天經) | [0549b03](https://cbetaonline.dila.edu.tw/T01n0026_p0549b03) |
+| 080 | [迦絺那經](071–080.md#080-迦絺那經) | [0551c26](https://cbetaonline.dila.edu.tw/T01n0026_p0551c26) |
+| 081 | [念身經](081–090.md#081-念身經) | [0554c10](https://cbetaonline.dila.edu.tw/T01n0026_p0554c10) |
+| 082 | [支離彌梨經](081–090.md#082-支離彌梨經) | [0557c17](https://cbetaonline.dila.edu.tw/T01n0026_p0557c17) |
+| 083 | [長老上尊睡眠經](081–090.md#083-長老上尊睡眠經) | [0559b27](https://cbetaonline.dila.edu.tw/T01n0026_p0559b27) |
+| 084 | [無刺經](081–090.md#084-無刺經) | [0560b22](https://cbetaonline.dila.edu.tw/T01n0026_p0560b22) |
+| 085 | [真人經](081–090.md#085-真人經) | [0561a20](https://cbetaonline.dila.edu.tw/T01n0026_p0561a20) |
+| 086 | [說處經](081–090.md#086-說處經) | [0562a19](https://cbetaonline.dila.edu.tw/T01n0026_p0562a19) |
+| 087 | [穢經](081–090.md#087-穢經) | [0566a13](https://cbetaonline.dila.edu.tw/T01n0026_p0566a13) |
+| 088 | [求法經](081–090.md#088-求法經) | [0569c23](https://cbetaonline.dila.edu.tw/T01n0026_p0569c23) |
+| 089 | [比丘請經](081–090.md#089-比丘請經) | [0571b29](https://cbetaonline.dila.edu.tw/T01n0026_p0571b29) |
+| 090 | [知法經](081–090.md#090-知法經) | [0572c14](https://cbetaonline.dila.edu.tw/T01n0026_p0572c14) |
+| 091 | [周那問見經](091–100.md#091-周那問見經) | [0573b13](https://cbetaonline.dila.edu.tw/T01n0026_p0573b13) |
+| 092 | [青白蓮華喻經](091–100.md#092-青白蓮華喻經) | [0574c01](https://cbetaonline.dila.edu.tw/T01n0026_p0574c01) |
+| 093 | [水淨梵志經](091–100.md#093-水淨梵志經) | [0575a19](https://cbetaonline.dila.edu.tw/T01n0026_p0575a19) |
+| 094 | [黑比丘經](091–100.md#094-黑比丘經) | [0576a16](https://cbetaonline.dila.edu.tw/T01n0026_p0576a16) |
+| 095 | [住法經](091–100.md#095-住法經) | [0577b02](https://cbetaonline.dila.edu.tw/T01n0026_p0577b02) |
+| 096 | [無經](091–100.md#096-無經) | [0577c15](https://cbetaonline.dila.edu.tw/T01n0026_p0577c15) |
+| 097 | [大因經](091–100.md#097-大因經) | [0578b07](https://cbetaonline.dila.edu.tw/T01n0026_p0578b07) |
+| 098 | [念處經](091–100.md#098-念處經) | [0582b07](https://cbetaonline.dila.edu.tw/T01n0026_p0582b07) |
+| 099 | [苦陰經](091–100.md#099-苦陰經) | [0584c08](https://cbetaonline.dila.edu.tw/T01n0026_p0584c08) |
+| 100 | [苦陰經](091–100.md#100-苦陰經) | [0586b02](https://cbetaonline.dila.edu.tw/T01n0026_p0586b02) |
 
 [學術解讀](../解讀_學術.md)｜[白話解讀](../解讀_白話.md)
